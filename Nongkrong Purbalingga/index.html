@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nongkrong Purbalingga | Rekomendasi Tempat Nongkrong</title>
+
+    <meta name="description" content="Temukan rekomendasi cafe, coffee shop, dan tempat nongkrong di Purbalingga melalui Explore Purbalingga.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#beranda" class="brand">
+                Nongkrong Purbalingga<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                ☰
+            </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#beranda" class="nav-link">Beranda</a>
+            <a href="#jelajahi" class="nav-link">Jelajahi Tempat</a>
+        </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="beranda">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <h1>
+                        Temukan Tempat
+                        <span>Nongkrong atau Nugas</span>
+                        Favoritmu Di Purbalingga
+                    </h1>
+
+                    <p>
+                        Bingung cari tempat buat nongkrong atau tempat yang cocok untuk ngerjain tugas kuliah/kerja
+                        di Purbalingga? Temukan berbagai rekomendasi cafe,
+                        coffee shop, dan tempat menarik lainnya di sini.
+                    </p>
+
+                    <a href="#jelajahi" class="btn-primary">
+                        Mulai Jelajahi
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <div class="hero-decoration">
+                    <div class="hero-card">
+                        <div class="hero-card-icon">
+                        <img src="img/pbg.PNG" alt="Tulisan Purbalingga di Alun-Alun Purbalingga">
+                    </div>
+                        <h3>Nongkrong Purbalingga</h3>
+                        <p>Temukan tempat yang cocok untuk setiap aktivitasmu di purbalingga.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="explore-section" id="jelajahi">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">BINGUNG MAU NONGKRONG DI PURBALINGGA?</span>
+
+                    <h2>Website Ini menjadi jawaban</h2>
+
+                    <p>
+                        Cari dan temukan berbagai tempat nongkrong
+                        yang sesuai dengan keinginanmu disini.
+                    </p>
+                </div>
+
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Cari nama tempat atau lokasi..."
+                        autocomplete="off"
+                    >
+
+                    <button id="clearSearch" type="button" aria-label="Hapus pencarian">
+                        ×
+                    </button>
+                </div>
+
+
+                <div class="filter-list">
+
+                    <button class="filter-button active" data-filter="semua">
+                        Semua
+                    </button>
+
+                    <button class="filter-button" data-filter="cafe">
+                        Cafe
+                    </button>
+
+                    <button class="filter-button" data-filter="coffee-shop">
+                        Coffee Shop
+                    </button>
+
+                    <button class="filter-button" data-filter="nongkrong">
+                        Tempat Nongkrong
+                    </button>
+
+                    <button class="filter-button" data-filter="outdoor">
+                        Outdoor
+                    </button>
+
+                </div>
+
+
+                <div class="result-information">
+                    <p id="resultCount">Menampilkan tempat</p>
+                </div>
+
+
+                <div class="place-grid" id="placeGrid"></div>
+
+
+                <div class="empty-message" id="emptyMessage">
+                    <div>⌕</div>
+                    <h3>Tempat tidak ditemukan</h3>
+                    <p>Coba gunakan kata kunci atau kategori lainnya.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>Nongkrong Purbalingga<span>.</span></h3>
+                <p>Temukan tempat nongkrong dan nugas di Purbalingga.</p>
+            </div>
+
+            <p class="copyright">
+                © <span id="year"></span> Nongkrong Purbalingga.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
